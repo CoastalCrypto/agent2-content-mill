@@ -1,0 +1,16 @@
+Hi {name},
+
+Welcome! Your Content Mill subscription is active.
+
+To start generating your weekly content, please fill out this quick 4-question form:
+{form_url}
+
+It takes 2 minutes and tells us your niche, tone, and target audience so we can
+tailor your scripts perfectly.
+
+Your first content bundle will be ready the Monday after we receive your answers.
+It'll land in your Google Drive folder: {drive_url}
+
+Questions? Reply to this email.
+
+— Content Mill

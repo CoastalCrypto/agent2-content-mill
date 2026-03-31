@@ -1,0 +1,12 @@
+Hi {name},
+
+Your weekly content bundle is ready:
+{drive_url}
+
+This week's scripts:
+{script1_preview}
+
+Your posting calendar is in the same folder.
+
+See you next Monday,
+— Content Mill
